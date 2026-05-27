@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node _extract.cjs)",
+      "Bash(mv _extracted_images/* public/images/)",
+      "Bash(mv _extracted_video/* public/video/)",
+      "Bash(npm run *)",
+      "Bash(curl -s \"http://localhost:5175/src/index.css\")"
+    ]
+  }
+}
